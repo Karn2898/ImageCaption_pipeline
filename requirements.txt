@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+pillow
+spacy
+prometheus-fastapi-instrumentator
+
